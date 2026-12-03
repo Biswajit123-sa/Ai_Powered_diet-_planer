@@ -129,17 +129,7 @@ const Landing = () => {
           <p className="text-slate-400 text-sm">
             © {new Date().getFullYear()} NutriAI. All rights reserved.
           </p>
-          <div className="flex gap-4">
-            <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-orange-500 hover:text-white transition-colors">
-              <i className="fa-brands fa-twitter"></i>
-            </a>
-            <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-orange-500 hover:text-white transition-colors">
-              <i className="fa-brands fa-github"></i>
-            </a>
-            <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-orange-500 hover:text-white transition-colors">
-              <i className="fa-brands fa-linkedin"></i>
-            </a>
-          </div>
+          
         </div>
       </footer>
     </div>
